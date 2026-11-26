@@ -1,0 +1,23 @@
+{
+  "name": "arise",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mobile": "bun --cwd apps/mobile start",
+    "android": "bun --cwd apps/mobile android",
+    "typecheck": "bun --filter '*' typecheck",
+    "lint": "bun --filter '*' lint",
+    "test": "bun test packages/domain packages/contracts",
+    "test:domain": "bun test packages/domain",
+    "test:contracts": "bun test packages/contracts",
+    "simulate:progression": "bun run packages/domain/src/simulate.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "~6.0.3"
+  }
+}

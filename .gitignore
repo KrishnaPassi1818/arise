@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Environment
+.env
+.env*
+!.env.example
+
+# Editor / AI tooling
+.vscode/
+.claude/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Keys / Certificates
+*.pem
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# macOS / Linux
+.DS_Store
+*.log
+
+# Supabase
+supabase/.branches
+supabase/.temp
+
+# Test coverage
+coverage/
